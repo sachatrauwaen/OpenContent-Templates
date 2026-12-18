@@ -11,6 +11,10 @@
     },
     "Message": {
       "type": "textarea"
+    },
+    "Title": {
+      "type": "text",
+      "hidden": true
     }
   }
 }

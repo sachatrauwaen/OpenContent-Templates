@@ -16,6 +16,10 @@
     "Message": {
       "type": "string",
       "title": "Message"
+    },
+    "Title": {
+      "type": "string",
+      "title": "Title hidden"
     }
   }
 }
